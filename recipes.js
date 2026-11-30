@@ -4133,6 +4133,30 @@ window.RECIPES = [
   "tip": []
  },
  {
+  "id": "meal-46",
+  "cat": "meal",
+  "title": "도미솥밥",
+  "img": "img/ig-meal-46.webp",
+  "ig": "https://www.instagram.com/reel/DgXE-gSzAY-/",
+  "added": "2026-11-30",
+  "posted": "2026-11-30",
+  "serves": "6인 기준",
+  "ingredients": [
+   "쌀 600ml",
+   "홍게백간장 6큰술",
+   "참돔스테이크 230g",
+   "부추 조금",
+   "버터 10g"
+  ],
+  "steps": [
+   "물과 쌀을 1:1로 넣고 간장으로 간을 맞춰주세요 (물 100ml당 간장 1큰술)",
+   "도미는 껍질부터 70% 정도 익혀주세요",
+   "물이 끓어오르면 도미를 넣고 약불로 15분 끓인 뒤 10분간 뜸 들여주세요",
+   "마지막에 다진 부추와 버터를 넣고 섞어주면 완성!"
+  ],
+  "tip": []
+ },
+ {
   "id": "dessert-01",
   "cat": "dessert",
   "title": "레몬포셋",
