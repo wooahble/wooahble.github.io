@@ -5,7 +5,7 @@
 /* 공구 소식 — 인포크링크(link.inpock.co.kr/wooahble)의 "Coming up Next" 일정. brand=브랜드명(배너 제목 "지홈(우아블) X 브랜드 공동구매"), title=상품명, start/end 는 한국시간 "YYYY-MM-DDTHH:MM", img=배너 사진(없으면 ""), link=노션 알림신청(지홈) 공개 페이지 주소, 끝난 공구는 자동으로 숨겨짐 */
 window.GONGGU = [
  {"brand": "드부이에", "title": "초크팬", "start": "2026-12-02T10:00", "end": "2026-12-06T23:59", "img": "img/gb-debuyer-2.webp", "link": "https://wooahble.github.io/go/debuyer/"},
- {"brand": "라로쉐", "title": "글라스웨어", "start": "2026-12-18T10:00", "end": "2026-12-20T23:59", "img": "img/gb-laroche.webp", "link": ""}
+ {"brand": "라로쉐", "title": "글라스웨어", "start": "2026-12-18T10:00", "end": "2026-12-20T23:59", "img": "img/gb-laroche.webp", "link": "https://serious-marmot-6b9.notion.site/8a89d09c3ca082b5935001378c48164e"}
 ];
 /* 이벤트 배너 — type: code(할인코드) / product(우아블 상품) / video(유튜브). 공구(GONGGU)는 이 배너들 앞에 자동으로 붙음 */
 window.EVENTS = [
@@ -14,7 +14,7 @@ window.EVENTS = [
  {"type": "video", "kicker": "우아블 유튜브 최신 영상", "title": "\"다 이렇게 쓰는거 아니었어..?\" 6개월마다 코팅팬 버리셨다면, 이 습관 3가지만 바꾸세요! / 프라이팬 추천 및 저렴하게 사는 법", "img": "img/ev-video-L2t-3sK8Vyw-full.webp", "link": "https://www.youtube.com/watch?v=L2t-3sK8Vyw"},
  {"type": "product", "kicker": "우아블 자체제작", "title": "Gift Tissue", "sub": "식탁 위에 두는 기프트티슈", "img": "img/ev-tissue.webp", "link": "https://wooahble.com/shop_view/?idx=72"}
 ];
-window.BOOK = {"updated": "2026-12-04"};
+window.BOOK = {"updated": "2026-12-07"};
 window.RECIPES = [
  {
   "id": "tips-01",
