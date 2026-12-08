@@ -4,7 +4,7 @@
    added: 추가한 날짜(YYYY-MM-DD). posted: 인스타에 올라온 날짜(YYYY-MM-DD) — 올라온 지 7일 동안 "새로 올라온 레시피"·NEW 표시. img: 없으면 "" */
 /* 공구 소식 — 인포크링크(link.inpock.co.kr/wooahble)의 "Coming up Next" 일정. brand=브랜드명(배너 제목 "지홈(우아블) X 브랜드 공동구매"), title=상품명, start/end 는 한국시간 "YYYY-MM-DDTHH:MM", img=배너 사진(없으면 ""), link=노션 알림신청(지홈) 공개 페이지 주소, 끝난 공구는 자동으로 숨겨짐 */
 window.GONGGU = [
- {"brand": "드부이에", "title": "초크팬", "start": "2026-12-02T10:00", "end": "2026-12-06T23:59", "img": "img/gb-debuyer-2.webp", "link": "https://wooahble.github.io/go/debuyer/"},
+ {"brand": "", "title": "우아블 자개구름플래터 B급 나눔", "start": "2026-12-09T22:00", "end": "2026-12-11T23:59", "img": "img/gb-wooahble-jagae.webp", "link": "https://app.notion.com/p/B-grade-3fe9d09c3ca080bd8ac6d93772066468"},
  {"brand": "라로쉐", "title": "글라스웨어", "start": "2026-12-18T10:00", "end": "2026-12-20T23:59", "img": "img/gb-laroche.webp", "link": "https://serious-marmot-6b9.notion.site/8a89d09c3ca082b5935001378c48164e"}
 ];
 /* 이벤트 배너 — type: code(할인코드) / product(우아블 상품) / video(유튜브). 공구(GONGGU)는 이 배너들 앞에 자동으로 붙음 */
@@ -14,7 +14,7 @@ window.EVENTS = [
  {"type": "video", "kicker": "우아블 유튜브 최신 영상", "title": "\"다 이렇게 쓰는거 아니었어..?\" 6개월마다 코팅팬 버리셨다면, 이 습관 3가지만 바꾸세요! / 프라이팬 추천 및 저렴하게 사는 법", "img": "img/ev-video-L2t-3sK8Vyw-full.webp", "link": "https://www.youtube.com/watch?v=L2t-3sK8Vyw"},
  {"type": "product", "kicker": "우아블 자체제작", "title": "Gift Tissue", "sub": "식탁 위에 두는 기프트티슈", "img": "img/ev-tissue.webp", "link": "https://wooahble.com/shop_view/?idx=72"}
 ];
-window.BOOK = {"updated": "2026-12-07"};
+window.BOOK = {"updated": "2026-12-08"};
 window.RECIPES = [
  {
   "id": "tips-01",
@@ -2892,6 +2892,32 @@ window.RECIPES = [
   "tip": [
    "기호에 따라 레몬즙 추가"
   ]
+ },
+ {
+  "id": "main-36",
+  "cat": "main",
+  "title": "항정수육",
+  "img": "img/ig-main-36.webp",
+  "ig": "https://www.instagram.com/reel/DgpAhwaTOMG/",
+  "added": "2026-12-07",
+  "posted": "2026-12-07",
+  "serves": "",
+  "ingredients": [
+   "항정살 500g",
+   "마늘 10개",
+   "대파 반 단",
+   "통후추 1작은술",
+   "물",
+   "김장김치",
+   "곁들임용 마늘·고추"
+  ],
+  "steps": [
+   "냄비에 항정살, 마늘, 대파, 통후추를 넣고 고기가 잠기게 물을 부어주세요",
+   "끓기 시작하면 뚜껑 닫고 약불에 40분 삶기",
+   "불 끄고 10분 뜸 들여주세요",
+   "얇게 슬라이스해 김장김치와 함께 담아내면 끝!"
+  ],
+  "tip": []
  },
  {
   "id": "meal-01",
