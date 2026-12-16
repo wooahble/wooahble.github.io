@@ -13,7 +13,7 @@ window.EVENTS = [
  {"type": "video", "kicker": "우아블 유튜브 최신 영상", "title": "\"다 이렇게 쓰는거 아니었어..?\" 6개월마다 코팅팬 버리셨다면, 이 습관 3가지만 바꾸세요! / 프라이팬 추천 및 저렴하게 사는 법", "img": "img/ev-video-L2t-3sK8Vyw-full.webp", "link": "https://www.youtube.com/watch?v=L2t-3sK8Vyw"},
  {"type": "product", "kicker": "우아블 자체제작", "title": "Gift Tissue", "sub": "식탁 위에 두는 기프트티슈", "img": "img/ev-tissue.webp", "link": "https://wooahble.com/shop_view/?idx=72"}
 ];
-window.BOOK = {"updated": "2026-12-12"};
+window.BOOK = {"updated": "2026-12-16"};
 window.RECIPES = [
  {
   "id": "tips-01",
@@ -2915,6 +2915,28 @@ window.RECIPES = [
    "끓기 시작하면 뚜껑 닫고 약불에 40분 삶기",
    "불 끄고 10분 뜸 들여주세요",
    "얇게 슬라이스해 김장김치와 함께 담아내면 끝!"
+  ],
+  "tip": []
+ },
+ {
+  "id": "main-37",
+  "cat": "main",
+  "title": "홍가리비 3가지 요리",
+  "img": "img/ig-main-37.webp",
+  "ig": "https://www.instagram.com/reel/Dg7eAgmThJY/",
+  "added": "2026-12-16",
+  "posted": "2026-12-14",
+  "serves": "",
+  "ingredients": [
+   "홍가리비",
+   "토마토소스",
+   "치즈",
+   "수제비 or 파스타"
+  ],
+  "steps": [
+   "가리비찜: 냄비에 입이 위로 오게 가리비를 담고 뚜껑 덮어 센 불 5분, 불 끄고 2분 뜸 들이기",
+   "치즈구이: 찐 가리비 한쪽 껍질을 떼고 토마토소스+치즈 올려 치즈 녹을 때까지 굽기",
+   "가리비 수제비: 냄비에 남은 육수에 물 붓고 간 맞춘 뒤 수제비나 파스타 넣어 끓이기"
   ],
   "tip": []
  },
