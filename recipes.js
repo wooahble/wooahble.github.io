@@ -4,7 +4,7 @@
    added: 추가한 날짜(YYYY-MM-DD). posted: 인스타에 올라온 날짜(YYYY-MM-DD) — 올라온 지 7일 동안 "새로 올라온 레시피"·NEW 표시. img: 없으면 "" */
 /* 공구 소식 — 인포크링크(link.inpock.co.kr/wooahble)의 "Coming up Next" 일정. brand=브랜드명(배너 제목 "지홈(우아블) X 브랜드 공동구매"), title=상품명, start/end 는 한국시간 "YYYY-MM-DDTHH:MM", img=배너 사진(없으면 ""), link=노션 알림신청(지홈) 공개 페이지 주소, 끝난 공구는 자동으로 숨겨짐 */
 window.GONGGU = [
- {"brand": "라로쉐", "title": "글라스웨어", "start": "2026-12-18T10:00", "end": "2026-12-20T23:59", "img": "img/gb-laroche.webp", "link": "https://serious-marmot-6b9.notion.site/8a89d09c3ca082b5935001378c48164e"}
+ {"brand": "라로쉐", "title": "글라스웨어", "start": "2026-12-17T10:00", "end": "2026-12-20T23:59", "img": "img/gb-laroche.webp", "link": "https://wooahble.github.io/go/laroche/"}
 ];
 /* 이벤트 배너 — type: code(할인코드) / product(우아블 상품) / video(유튜브). 공구(GONGGU)는 이 배너들 앞에 자동으로 붙음 */
 window.EVENTS = [
