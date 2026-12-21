@@ -3,9 +3,7 @@
    steps: 문자열 배열(👉 뒤는 작은 팁으로 표시). tip: 문자열 배열.
    added: 추가한 날짜(YYYY-MM-DD). posted: 인스타에 올라온 날짜(YYYY-MM-DD) — 올라온 지 7일 동안 "새로 올라온 레시피"·NEW 표시. img: 없으면 "" */
 /* 공구 소식 — 인포크링크(link.inpock.co.kr/wooahble)의 "Coming up Next" 일정. brand=브랜드명(배너 제목 "지홈(우아블) X 브랜드 공동구매"), title=상품명, start/end 는 한국시간 "YYYY-MM-DDTHH:MM", img=배너 사진(없으면 ""), link=노션 알림신청(지홈) 공개 페이지 주소, 끝난 공구는 자동으로 숨겨짐 */
-window.GONGGU = [
- {"brand": "라로쉐", "title": "글라스웨어", "start": "2026-12-18T10:00", "end": "2026-12-20T23:59", "img": "img/gb-laroche.webp", "link": "https://wooahble.github.io/go/laroche/"}
-];
+window.GONGGU = [];
 /* 이벤트 배너 — type: code(할인코드) / product(우아블 상품) / video(유튜브). 공구(GONGGU)는 이 배너들 앞에 자동으로 붙음 */
 window.EVENTS = [
  {"type": "code", "kicker": "FOLLOW EVENT", "title": "지홈 팔로우하면 우아블 5% 할인", "code": "WAB2025F", "img": "img/ev-code.webp", "link": "https://wooahble.com/?utm_source=recipebook&utm_medium=web&utm_campaign=recipebook"},
@@ -13,7 +11,7 @@ window.EVENTS = [
  {"type": "video", "kicker": "우아블 유튜브 최신 영상", "title": "\"다 이렇게 쓰는거 아니었어..?\" 6개월마다 코팅팬 버리셨다면, 이 습관 3가지만 바꾸세요! / 프라이팬 추천 및 저렴하게 사는 법", "img": "img/ev-video-L2t-3sK8Vyw-full.webp", "link": "https://www.youtube.com/watch?v=L2t-3sK8Vyw"},
  {"type": "product", "kicker": "우아블 자체제작", "title": "Gift Tissue", "sub": "식탁 위에 두는 기프트티슈", "img": "img/ev-tissue.webp", "link": "https://wooahble.com/shop_view/?idx=72"}
 ];
-window.BOOK = {"updated": "2026-12-19"};
+window.BOOK = {"updated": "2026-12-21"};
 window.RECIPES = [
  {
   "id": "tips-01",
