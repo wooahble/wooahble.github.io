@@ -8,10 +8,10 @@ window.GONGGU = [];
 window.EVENTS = [
  {"type": "code", "kicker": "FOLLOW EVENT", "title": "지홈 팔로우하면 우아블 5% 할인", "code": "WAB2025F", "img": "img/ev-code.webp", "link": "https://wooahble.com/?utm_source=recipebook&utm_medium=web&utm_campaign=recipebook"},
  {"type": "product", "kicker": "우아블 자체제작", "title": "식탁매트 Flatter", "sub": "레시피 속 그 식탁매트", "img": "img/ev-flatter.webp", "link": "https://wooahble.com/shop_view/?idx=69"},
- {"type": "video", "kicker": "우아블 유튜브 최신 영상", "title": "\"다 이렇게 쓰는거 아니었어..?\" 6개월마다 코팅팬 버리셨다면, 이 습관 3가지만 바꾸세요! / 프라이팬 추천 및 저렴하게 사는 법", "img": "img/ev-video-L2t-3sK8Vyw-full.webp", "link": "https://www.youtube.com/watch?v=L2t-3sK8Vyw"},
+ {"type": "video", "kicker": "우아블 유튜브 최신 영상", "title": "홈파티 고수의 컬리 연말홈파티 추천템🎉 홈파티는 거창하고, 분위기는 내고싶다면?✨", "img": "img/ev-video-QgMcGXGGufI-full.webp", "link": "https://www.youtube.com/watch?v=QgMcGXGGufI"},
  {"type": "product", "kicker": "우아블 자체제작", "title": "Gift Tissue", "sub": "식탁 위에 두는 기프트티슈", "img": "img/ev-tissue.webp", "link": "https://wooahble.com/shop_view/?idx=72"}
 ];
-window.BOOK = {"updated": "2026-12-21"};
+window.BOOK = {"updated": "2026-12-22"};
 window.RECIPES = [
  {
   "id": "tips-01",
